@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">BRAVIA 视频键</string>
+    <string name="service_name">BRAVIA 视频键拦截服务</string>
+    <string name="service_description">拦截 Sony 遥控器的视频键并打开指定应用。本服务没有读取屏幕内容的能力。</string>
+    <string name="subtitle">Sony BRAVIA 遥控器 · 视频键</string>
+    <string name="current_target">视频键绑定应用</string>
+    <string name="service_enabled">无障碍服务已启用</string>
+    <string name="service_disabled">无障碍服务未启用</string>
+    <string name="service_settings">无障碍设置</string>
+    <string name="mapping_enabled">映射已启用</string>
+    <string name="mapping_paused">映射已暂停 · 恢复原厂按键行为</string>
+    <string name="pause_mapping">暂停映射</string>
+    <string name="resume_mapping">启用映射</string>
+    <string name="choose_target">更换绑定应用</string>
+    <string name="reset_target">恢复 Apple TV 默认绑定</string>
+    <string name="cancel">取消</string>
+    <string name="unavailable_target">%1$s（不可用）</string>
+    <string name="no_apps">未找到可启动的应用。</string>
+    <string name="cannot_launch">无法打开绑定应用，请在 BRAVIA 视频键中检查设置。</string>
+    <string name="cannot_open_settings">无法打开系统设置。</string>
+</resources>

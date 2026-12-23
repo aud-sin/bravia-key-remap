@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">BRAVIA Video Key</string>
+    <string name="service_name">BRAVIA Video Key filter</string>
+    <string name="service_description">Filters the Sony remote Video key and opens your selected app. Screen contents are inaccessible to this service.</string>
+    <string name="subtitle">Sony BRAVIA remote · Video key</string>
+    <string name="current_target">Video key opens</string>
+    <string name="service_enabled">Accessibility service enabled</string>
+    <string name="service_disabled">Accessibility service disabled</string>
+    <string name="service_settings">Accessibility settings</string>
+    <string name="mapping_enabled">Mapping enabled</string>
+    <string name="mapping_paused">Mapping paused · original key behavior</string>
+    <string name="pause_mapping">Pause mapping</string>
+    <string name="resume_mapping">Enable mapping</string>
+    <string name="choose_target">Choose target app</string>
+    <string name="reset_target">Restore Apple TV binding</string>
+    <string name="cancel">Cancel</string>
+    <string name="unavailable_target">%1$s (unavailable)</string>
+    <string name="no_apps">No launchable apps found.</string>
+    <string name="cannot_launch">Unable to open the selected app. Check the binding in BRAVIA Video Key.</string>
+    <string name="cannot_open_settings">Unable to open system settings.</string>
+</resources>

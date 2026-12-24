@@ -1,8 +1,8 @@
 <resources>
     <string name="app_name">BRAVIA 视频键</string>
     <string name="service_name">BRAVIA 视频键拦截服务</string>
-    <string name="service_description">拦截 Sony 遥控器的视频键并打开指定应用。本服务没有读取屏幕内容的能力。</string>
-    <string name="subtitle">Sony BRAVIA 遥控器 · 视频键</string>
+    <string name="service_description">使用 Sony 遥控器视频键打开指定应用，并通过当前窗口包名判断，在 Apple TV 中使用屏显键切换 ATV Diagnostics。</string>
+    <string name="subtitle">Sony BRAVIA 遥控器 · 视频键和屏显键</string>
     <string name="current_target">视频键绑定应用</string>
     <string name="service_enabled">无障碍服务已启用</string>
     <string name="service_disabled">无障碍服务未启用</string>

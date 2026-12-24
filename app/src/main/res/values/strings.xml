@@ -1,8 +1,8 @@
 <resources>
     <string name="app_name">BRAVIA Video Key</string>
     <string name="service_name">BRAVIA Video Key filter</string>
-    <string name="service_description">Filters the Sony remote Video key and opens your selected app. Screen contents are inaccessible to this service.</string>
-    <string name="subtitle">Sony BRAVIA remote · Video key</string>
+    <string name="service_description">Opens your selected app with the Sony Video key. Uses the active window package to toggle ATV Diagnostics with the Display key in Apple TV.</string>
+    <string name="subtitle">Sony BRAVIA remote · Video and Display keys</string>
     <string name="current_target">Video key opens</string>
     <string name="service_enabled">Accessibility service enabled</string>
     <string name="service_disabled">Accessibility service disabled</string>

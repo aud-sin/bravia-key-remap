@@ -10,6 +10,8 @@ A lightweight Android TV utility for remapping the dedicated Video key on compat
 2. Open **BRAVIA Video Key** and enable its service in **Accessibility settings**. Disable other key-filtering services, such as Key Mapper, to avoid conflicts.
 3. Press the Video key to open Apple TV. Use the settings screen with the TV remote to choose another app, pause or enable mapping, or restore the Apple TV binding.
 
+Version 1.1 integrates with ATV Diagnostics 0.3.0 signed with the same certificate. A short press of the physical Display key toggles the HUD in Apple TV. Entering Apple TV starts collection with the HUD hidden on a cold start. Pausing mapping restores both original keys.
+
 The default binding is `com.apple.atve.androidtv.appletv/com.apple.atve.androidtv.appletv.MainActivity`. The app picker includes both `LAUNCHER` and `LEANBACK_LAUNCHER` activities and prefers TV launchers when an app has both. The saved binding and mapping status are restored automatically when Android reconnects the authorized accessibility service after reboot.
 
 To return to the original Video key behavior, pause mapping or disable the service. To uninstall via ADB:
@@ -23,6 +25,7 @@ adb uninstall local.bravia.keyremap
 - Uses Java and native Android APIs, with English and Simplified Chinese settings navigable via a TV remote.
 - `AccessibilityService.onKeyEvent()` with `FLAG_REQUEST_FILTER_KEY_EVENTS` matches Android KeyCode 203 and Linux ScanCode 595. Gamepad and joystick sources are excluded.
 - Consumes both DOWN and UP for mapped presses. Long presses and rapid consecutive presses are suppressed, with an 800 ms quiet interval before another launch.
+- The Display key matches the observed KeyCode 165 and ScanCode 358. Window-state events and Activity metadata identify Apple TV in the foreground. An explicit service intent protected by a signature permission toggles the HUD on short key release.
 - Stores preferences on the device. No internet permission, advertising, telemetry, third-party runtime libraries, or screen-content retrieval.
 - Requires only Android accessibility authorization. Root, Shizuku, modification of system apps or key layouts, and a persistent ADB connection are unnecessary.
 
@@ -38,6 +41,8 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 On Windows, run `gradlew.bat` instead of `./gradlew`. A cached environment can use `--offline`. The project targets API 31 and supports API 26 and later. It is intended for sideloading.
 
 The GitHub Release APK uses a dedicated release signing key. If a debug-signed build is already installed, uninstall it first and re-enable the accessibility service after installing the release APK.
+
+The local R05 integration APK uses the existing television's debug signing certificate. Both apps must share a signing certificate for the integration permission to be granted.
 
 ## Compatibility and validation
 

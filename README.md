@@ -15,7 +15,7 @@ A lightweight utility for remapping the dedicated Video key on compatible Sony B
 
 Your binding and mapping settings are saved locally and restored after reboot with the accessibility service enabled.
 
-## Version 1.2
+## Version 1.1
 
 - Silver-grey glass-style TV dashboard, full-screen five-column app picker, dialogs and notifications.
 - Displays the actual mapping status, including missing apps and accessibility authorization.

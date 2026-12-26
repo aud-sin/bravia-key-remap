@@ -30,6 +30,29 @@ final class MappingSettings {
     }
 
     void setTarget(ComponentName target) {
-        preferences.edit().putString("target", target.flattenToString()).apply();
+        setTarget(target, null);
+    }
+
+    void setTarget(ComponentName target, String label) {
+        preferences.edit().putString("target", target.flattenToString())
+                .putString("target_label", label).apply();
+    }
+
+    String getTargetLabel() {
+        return preferences.getString("target_label", null);
+    }
+
+    void rememberTargetLabel(String label) {
+        if (!label.equals(getTargetLabel())) {
+            preferences.edit().putString("target_label", label).apply();
+        }
+    }
+
+    String getLanguage() {
+        return MappingPolicy.language(preferences.getString("language", "system"));
+    }
+
+    void setLanguage(String language) {
+        preferences.edit().putString("language", MappingPolicy.language(language)).apply();
     }
 }

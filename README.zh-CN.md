@@ -40,8 +40,6 @@
 
 Windows 使用 `gradlew.bat`。项目 targetSdk 31，minSdk 26。
 
-GitHub Release APK 使用独立的发布签名。覆盖升级需要相同的签名证书。如果已安装其他签名的版本，需要先卸载，再安装发布版并重新授权无障碍服务。
-
 ## 许可
 
 [MIT](LICENSE)

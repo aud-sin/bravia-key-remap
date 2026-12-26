@@ -40,8 +40,6 @@ Use JDK 17 or later compatible with Gradle 8.13, Android SDK Platform 36 and Bui
 
 On Windows, use `gradlew.bat`. The app targets API 31 and supports API 26 and later.
 
-The GitHub Release APK uses a dedicated release signing key. Upgrades require the same signing certificate. If a differently signed build is installed, uninstall it before installing the release APK and re-enable the accessibility service.
-
 ## License
 
 [MIT](LICENSE)

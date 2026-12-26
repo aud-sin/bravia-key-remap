@@ -2,33 +2,31 @@
 
 [简体中文](README.zh-CN.md)
 
-A lightweight Android TV utility for remapping the dedicated Video key on compatible Sony BRAVIA remotes. It handles only the Video key.
+A lightweight utility for remapping the dedicated Video key on compatible Sony BRAVIA remotes. Requires Android TV 8.0 or later.
 
 ## Installation and use
 
-1. Download the APK from [GitHub Releases](https://github.com/aud-sin/bravia-key-remap/releases/latest) and sideload it on your TV.
-2. Open BRAVIA Video Key and enable its service in **Accessibility settings**.
-3. Press the Video key to open Apple TV. The settings screen shows the saved mapping preference, accessibility service status, and whether the binding is available.
-4. Choose **Change bound app** to browse installed apps. Use the remote's directional keys to move between tiles or pages, OK to bind, and Back to cancel.
+1. Download the APK from [GitHub Releases](https://github.com/aud-sin/bravia-key-remap/releases/latest) and install it on your TV.
+2. Open BRAVIA Video Key, go to **Accessibility settings**, and enable **BRAVIA Video Key filter**.
+3. The default binding is Apple TV. When mapping is active, the Video key opens Apple TV if it is installed.
+4. Choose **Change bound app** to select another launchable app. Use the remote's directional keys to navigate, OK to confirm, and Back to cancel.
 5. Use **Restore Apple TV binding** to return to the default app. Pause mapping or disable the accessibility service to restore the original Video key behaviour.
 6. The display language can follow the system or be set to English or Simplified Chinese.
 
-The default binding is `com.apple.atve.androidtv.appletv/com.apple.atve.androidtv.appletv.MainActivity`. The picker includes both `LEANBACK_LAUNCHER` and `LAUNCHER` activities and prefers TV launchers when an app has both. The binding and mapping preference are saved locally and restored when Android reconnects the authorized accessibility service after reboot.
+Your binding and mapping settings are saved locally and restored after reboot with the accessibility service enabled.
 
 ## Version 1.2
 
 - Silver-grey glass-style TV dashboard, full-screen five-column app picker, dialogs and notifications.
-- Separate saved mapping preference and effective status, including missing apps and accessibility authorization.
-- Persistent display language selection.
-- Video-key-only accessibility filtering.
+- Displays the actual mapping status, including missing apps and accessibility authorization.
+- Automatically saves the selected display language.
+- Handles only the Video key.
 
-## Implementation and privacy
+## Privacy and operation
 
-- Java and native Android views, with directional remote navigation.
-- `AccessibilityService.onKeyEvent()` matches Android KeyCode 203 and Linux ScanCode 595. Gamepad and joystick sources are excluded.
-- Mapped presses consume both DOWN and UP, with repeat and rapid-press suppression and an 800 ms quiet interval before another launch.
-- All preferences are stored locally. The app has no internet permission, advertising, telemetry, third-party runtime libraries or screen-content retrieval.
-- Only accessibility authorization is required. Root, Shizuku and system key-layout modifications are unnecessary.
+- Handles the Video key only and suppresses repeated launches from long or rapid presses.
+- All settings are stored locally. No internet permission, advertising, telemetry or access to screen contents.
+- Requires accessibility authorization. No root access or system key-layout modifications are needed.
 
 ## Build from source
 
